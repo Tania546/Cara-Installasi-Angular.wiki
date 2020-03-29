@@ -6,7 +6,7 @@
 2. Untuk mengecek hasilnya apakah angular sudah terpasang atau belum gunakan perintah :
    **ng --version**
 
-![image](https://user-images.githubusercontent.com/62320821/77839310-a204fd80-71a5-11ea-8d32-411b085abb37.png)
+   ![image](https://user-images.githubusercontent.com/62320821/77839310-a204fd80-71a5-11ea-8d32-411b085abb37.png)
 
 3. Ketikkan perintah : 
 **ng new tekweb1800016052** 
