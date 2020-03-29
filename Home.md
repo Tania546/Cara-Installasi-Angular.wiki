@@ -17,3 +17,7 @@
 **cd tekweb1800016052**
 
 3. Lalu run projeknya dengan perintah : **ng s**
+
+![image](https://user-images.githubusercontent.com/62320821/77839436-eba21800-71a6-11ea-8be0-f7e8e0cb754c.png)
+
+4. Untuk melihat hasilnya, buka browser dan masuk ke localhost:4200
