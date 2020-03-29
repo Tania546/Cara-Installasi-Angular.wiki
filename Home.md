@@ -8,18 +8,19 @@
 
 ![image](https://user-images.githubusercontent.com/62320821/77839310-a204fd80-71a5-11ea-8d32-411b085abb37.png)
 
-## Membuat project baru
-
-1. Ketikkan perintah : 
+3. Ketikkan perintah : 
 **ng new tekweb1800016052** 
 ![image](https://user-images.githubusercontent.com/62320821/77839521-b3e7a000-71a7-11ea-9c51-a836ec34c428.png)
 
-2. Kemudian masuk ke folder projek :
+4. Kemudian masuk ke folder projek :
 **cd tekweb1800016052**
-
-3. Lalu run projeknya dengan perintah : **ng s**
+5. Lalu run projeknya dengan perintah : **ng s**
 ![image](https://user-images.githubusercontent.com/62320821/77839436-eba21800-71a6-11ea-8be0-f7e8e0cb754c.png)
 
-4. Untuk melihat hasilnya, buka browser dan masuk ke localhost:4200
+6. Untuk melihat hasilnya, buka browser dan masuk ke localhost:4200
 ![image](https://user-images.githubusercontent.com/62320821/77839472-3459d100-71a7-11ea-8d26-01ed8656bff4.png)
+
+7. Selanjutnya membuat file html(berisi praktikum 3-10) dengan judul halaman-utama
+Lalu simpan file html pada folder tekwebb1800016054 ==> src ==> apps
+Setelah itu run , dan lihat hasilnya
 
