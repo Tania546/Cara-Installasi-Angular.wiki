@@ -5,6 +5,7 @@
 
 2. Untuk mengecek hasilnya apakah angular sudah terpasang atau belum gunakan perintah :
    **ng --version**
+
 ![image](https://user-images.githubusercontent.com/62320821/77839310-a204fd80-71a5-11ea-8d32-411b085abb37.png)
 
 3. Ketikkan perintah : 
@@ -23,4 +24,5 @@
 ![image](https://user-images.githubusercontent.com/62320821/77839619-9a932380-71a8-11ea-920b-7aeb16b676d2.png)
 
 8. Lalu simpan file html pada folder tekwebb1800016052 ==> src ==> apps. Setelah itu run, dan lihat hasilnya
+![image](https://user-images.githubusercontent.com/62320821/77839661-daf2a180-71a8-11ea-9a8c-f365b1ecebc8.png)
 
