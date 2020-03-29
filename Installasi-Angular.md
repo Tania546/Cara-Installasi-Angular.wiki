@@ -1,3 +1,6 @@
+Angular adalah kerangka kerja desain-aplikasi dan platform pengembangan untuk membuat aplikasi satu halaman yang efisien dan canggih.
+Dokumen Angular ini membantu Anda mempelajari dan menggunakan kerangka kerja Angular dan platform pengembangan, dari aplikasi pertama hingga mengoptimalkan aplikasi satu halaman yang rumit untuk perusahaan. Tutorial dan panduan menyertakan contoh yang dapat diunduh untuk mempercepat proyek Anda.
+
 ##  Cara-Installasi-Angular 
 
 1. Buka cmd/terminal terlebih dahulu, kemudian ketiklah perintah sebagai berikut :
