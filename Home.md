@@ -21,3 +21,5 @@
 ![image](https://user-images.githubusercontent.com/62320821/77839436-eba21800-71a6-11ea-8be0-f7e8e0cb754c.png)
 
 4. Untuk melihat hasilnya, buka browser dan masuk ke localhost:4200
+![image](https://user-images.githubusercontent.com/62320821/77839472-3459d100-71a7-11ea-8d26-01ed8656bff4.png)
+
