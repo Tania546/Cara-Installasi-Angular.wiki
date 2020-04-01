@@ -6,5 +6,9 @@
 
 3. Selanjutnya buka file project kita yang ada pada directory user, lalu klik kanan pilih git bash
 ![image](https://user-images.githubusercontent.com/62320821/78162927-cac11780-7471-11ea-87ac-e1116094a730.png)
+![image](https://user-images.githubusercontent.com/62320821/78163558-c2b5a780-7472-11ea-99b5-3989bed20c6d.png
+
+4. Setelah itu buka Sublimate text/notepad++, lalu edit project app.vomponent yang terdapat pada folder src
+
 
 
