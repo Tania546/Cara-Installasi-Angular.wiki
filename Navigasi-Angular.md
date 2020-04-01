@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/62320821/78162927-cac11780-7471-11ea-87ac-e1116094a730.png)
 ![image](https://user-images.githubusercontent.com/62320821/78163558-c2b5a780-7472-11ea-99b5-3989bed20c6d.png)
 
-4. Setelah itu buka Sublimate text/notepad++, lalu edit project app.component yang terdapat pada folder src
+4. Setelah itu buka Sublimate text/notepad++, lalu edit project app.component yang terdapat pada folder src, seperti gambar di bawah 
 ![image](https://user-images.githubusercontent.com/62320821/78164695-5340b780-7474-11ea-9f79-7bc90e04f105.png)
 
 5. Lalu buka app.module.ts lalu copy bagian import yang nanti kita ekspor pada bagian Routing
