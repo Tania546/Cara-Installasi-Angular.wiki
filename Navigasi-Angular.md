@@ -22,7 +22,9 @@ component:StudentComponent }, { path:'teacher', component:TeacherComponent}
 ![image](https://user-images.githubusercontent.com/62320821/78166233-a74c9b80-7476-11ea-8fb9-4886bcd2f39e.png)
 
 8. Kemudian isi per link bisa di isikan pada teacher atau home atau student.component, terserah kita isinya apa. contoh seperti gambar dibawah 
+![image](https://user-images.githubusercontent.com/62320821/78167259-635a9600-7478-11ea-952e-924b2a33c4e1.png)
 
+9. Kemudian lihat hasilnya pada browser pada **localhot:4200**
 
 
 
