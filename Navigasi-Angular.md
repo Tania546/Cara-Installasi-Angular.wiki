@@ -2,3 +2,6 @@
 ![image](https://user-images.githubusercontent.com/62320821/78162507-28a12f80-7471-11ea-9db3-01c7d16f2f3d.png)
 
 2. Setelah itu masuk localhost:4200 untuk menampilkan project yang akan kita buat sebelumnya
+![image](https://user-images.githubusercontent.com/62320821/78162650-5dad8200-7471-11ea-8c74-8b8726d51011.png)
+
+3. Selanjutnya buka file project kita yang ada pada directory user, lalu klik kanan pilih git bash
