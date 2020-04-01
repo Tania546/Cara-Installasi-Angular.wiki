@@ -1,0 +1,1 @@
+1. Cara membuat navigasi pada angular caranya pertama on server terlebih dahulu dengan cara buka cmd, lalu tuliskan perintah  **ng serve**
