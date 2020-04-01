@@ -5,3 +5,6 @@
 ![image](https://user-images.githubusercontent.com/62320821/78162650-5dad8200-7471-11ea-8c74-8b8726d51011.png)
 
 3. Selanjutnya buka file project kita yang ada pada directory user, lalu klik kanan pilih git bash
+![image](https://user-images.githubusercontent.com/62320821/78162927-cac11780-7471-11ea-87ac-e1116094a730.png)
+
+
