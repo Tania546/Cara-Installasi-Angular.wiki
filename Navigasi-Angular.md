@@ -6,21 +6,20 @@
 
 3. Selanjutnya buka file project kita yang ada pada directory user, lalu klik kanan pilih git bash
 ![image](https://user-images.githubusercontent.com/62320821/78162927-cac11780-7471-11ea-87ac-e1116094a730.png)
+![image](https://user-images.githubusercontent.com/62320821/78163558-c2b5a780-7472-11ea-99b5-3989bed20c6d.png)
 
-  ![image](https://user-images.githubusercontent.com/62320821/78163558-c2b5a780-7472-11ea-99b5-3989bed20c6d.png)
-
-4. Setelah itu buka Sublimate text/notepad++, lalu edit project app.vomponent yang terdapat pada folder src
+4. Setelah itu buka Sublimate text/notepad++, lalu edit project app.component yang terdapat pada folder src
 ![image](https://user-images.githubusercontent.com/62320821/78164695-5340b780-7474-11ea-9f79-7bc90e04f105.png)
 
 5. Lalu buka app.module.ts lalu copy bagian import yang nanti kita ekspor pada bagian Routing
-
 ![image](https://user-images.githubusercontent.com/62320821/78164940-c3e7d400-7474-11ea-8969-d9f718ac61ee.png)
 
 6. Apabila sudah maka kita lanjut ke app-routing module, buat { path: 'home',component:HomeComponent }, { path:'student',
-	component:StudentComponent }, { path:'teacher', component:TeacherComponent} 
+component:StudentComponent }, { path:'teacher', component:TeacherComponent} 
 ![image](https://user-images.githubusercontent.com/62320821/78165350-66a05280-7475-11ea-9179-aec2b8278852.png)
 
 7. Setelah itu buka file Halaman-utama.html, lalu hubungkan dengan file home
+![image](https://user-images.githubusercontent.com/62320821/78166233-a74c9b80-7476-11ea-8fb9-4886bcd2f39e.png)
 
 
 
