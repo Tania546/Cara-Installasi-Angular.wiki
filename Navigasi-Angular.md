@@ -16,4 +16,7 @@
 
 ![image](https://user-images.githubusercontent.com/62320821/78164940-c3e7d400-7474-11ea-8969-d9f718ac61ee.png)
 
+6. Apabila sudah maka lanjut ke app-routing module, buat { path: 'home',component:HomeComponent }, lalu buat sama di ganti namanya student dan teacher
+![image](https://user-images.githubusercontent.com/62320821/78165350-66a05280-7475-11ea-9179-aec2b8278852.png)
+
 
