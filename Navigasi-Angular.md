@@ -26,6 +26,7 @@ component:StudentComponent }, { path:'teacher', component:TeacherComponent}
 
 9. Kemudian lihat hasilnya pada browser pada **localhot:4200**
 ![image](https://user-images.githubusercontent.com/62320821/78167486-c2b8a600-7478-11ea-8964-ea5606f8b146.png)
+![image](https://user-images.githubusercontent.com/62320821/78167656-027f8d80-7479-11ea-81bd-5563ab8c754a.png)
 
 
 
